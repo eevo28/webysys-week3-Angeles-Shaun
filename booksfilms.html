@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>My Crib — Books &amp; Films</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f0e8;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      background-color: #1a1a1a;
+      color: white;
+      padding: 40px;
+    }
+    .header h1 {
+      font-size: 60px;
+      margin: 0;
+    }
+    .header h1 span {
+      color: #c84b31;
+    }
+    .header p {
+      margin-top: 8px;
+      font-size: 15px;
+      color: #7a7060;
+      font-style: italic;
+    }
+
+    .blocks {
+      padding: 40px;
+    }
+
+    .block {
+      background-color: white;
+      border: 2px solid #ddd6c8;
+      border-radius: 4px;
+      margin-bottom: 24px;
+      overflow: hidden;
+
+      transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out, border-color 0.5s ease-in-out;
+    }
+    .block:hover {
+      border-color: #c84b31;
+      transform: scale(1.05);
+      transition: 0.5s;
+      transition-delay: 0.25s;
+      box-shadow: 0 10px 25px #c84b31;
+    }
+
+    .block-img {
+      background-color: #ddd6c8;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #7a7060;
+    }
+    .block-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .block-text {
+      padding: 24px 28px;
+    }
+    .block-num {
+      font-size: 50px;
+      font-weight: bold;
+      color: #ddd6c8;
+      line-height: 1;
+      margin-bottom: -8px;
+    }
+    .block-label {
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #c84b31;
+      margin-bottom: 6px;
+    }
+    .block-title {
+      font-size: 26px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .block-desc {
+      font-size: 15px;
+      color: #7a7060;
+      line-height: 1.7;
+    }
+
+    .footer {
+      background-color: #1a1a1a;
+      padding: 18px 40px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .footer a {
+      color: #f5f0e8;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 0 12px;
+    }
+    .footer a:hover {
+      color: #c84b31;
+    }
+    .footer a.current {
+      color: #c84b31;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Books <span>&amp; Films</span></h1>
+    <p>Cool stories that shaped my thinking.</p>
+  </div>
+
+<div class="blocks">
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/vagabond.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">01</div>
+      <div class="block-label">Manga (Historical, Seinen)</div>
+      <div class="block-title">Vagabond</div>
+      <div class="block-desc">A visually stunning story following Miyamoto Musashi’s journey to become a legendary swordsman, exploring themes of strength, discipline, and self-discovery.</div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/berserk.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">02</div>
+      <div class="block-label">Manga (Dark Fantasy, Seinen)</div>
+      <div class="block-title">Berserk</div>
+      <div class="block-desc">A dark and brutal tale of Guts, a lone warrior battling demons and fate in a grim world, known for its intense storytelling and detailed artwork.</div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/ippo.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">03</div>
+      <div class="block-label">Manga (Sports, Boxing)</div>
+      <div class="block-title">Hajime no Ippo</div>
+      <div class="block-desc">The story of Ippo Makunouchi, a shy boy who becomes a boxer, focusing on perseverance, growth, and the physical and mental challenges of the sport.</div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/reborn.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">04</div>
+      <div class="block-label">Manga (Action, Comedy, Shonen)</div>
+      <div class="block-title">Katekyo Hitman Reborn!</div>
+      <div class="block-desc">Follows Tsuna, a timid boy trained by a baby hitman to become a mafia boss, evolving from comedy into action-packed battles with supernatural elements.</div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/ttgl.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">05</div>
+      <div class="block-label">Anime (Mecha, Sci-Fi, Action)</div>
+      <div class="block-title">Tengen Toppa Gurren Lagann</div>
+      <div class="block-desc">A high-energy story about humanity rising from underground oppression, emphasizing courage, ambition, and believing in oneself through epic battles.</div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/bebop.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">06</div>
+      <div class="block-label">Anime (Sci-Fi, Noir, Space Western)</div>
+      <div class="block-title">Cowboy Bebop</div>
+      <div class="block-desc">A stylish series about bounty hunters traveling through space, blending action, jazz music, and themes of loneliness, past regrets, and identity.</div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/champloo.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">07</div>
+      <div class="block-label">Anime (Historical, Action, Hip-Hop Fusion)</div>
+      <div class="block-title">Samurai Champloo</div>
+      <div class="block-desc">A unique mix of samurai-era Japan and modern hip-hop style, following three travelers on an episodic journey full of action, humor, and adventure.</div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/rp1.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">08</div>
+      <div class="block-label">Film (Sci-Fi, Adventure)</div>
+      <div class="block-title">Ready Player One</div>
+      <div class="block-desc">Set in a virtual reality world, players compete in a massive treasure hunt, exploring themes of escapism, identity, and the balance between digital and real life.</div>
+    </div>
+  </div>
+
+</div>
+
+  <div class="footer">
+    <a href="index.html">About Me</a>
+    <a href="artists.html">Fav Artists</a>
+    <a href="booksfilms.html" class="current">Books &amp; Films</a>
+    <a href="cars.html">Fav Cars</a>
+    <a href="games.html">Fav Games</a>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>My Crib — Fav Cars</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f0e8;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      background-color: #1a1a1a;
+      color: white;
+      padding: 40px;
+    }
+    .header h1 {
+      font-size: 60px;
+      margin: 0;
+    }
+    .header h1 span {
+      color: #c84b31;
+    }
+    .header p {
+      margin-top: 8px;
+      font-size: 15px;
+      color: #7a7060;
+      font-style: italic;
+    }
+
+    .blocks {
+      padding: 40px;
+    }
+
+    .block {
+      background-color: white;
+      border: 2px solid #ddd6c8;
+      border-radius: 4px;
+      margin-bottom: 24px;
+      overflow: hidden;
+
+      transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out, border-color 0.5s ease-in-out;
+    }
+    .block:hover {
+      border-color: #c84b31;
+      transform: scale(1.05);
+      transition: 0.5s;
+      transition-delay: 0.25s;
+      box-shadow: 0 10px 25px #c84b31;
+    }
+
+    .block-img {
+      background-color: #ddd6c8;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #7a7060;
+    }
+    .block-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .block-text {
+      padding: 24px 28px;
+    }
+    .block-num {
+      font-size: 50px;
+      font-weight: bold;
+      color: #ddd6c8;
+      line-height: 1;
+      margin-bottom: -8px;
+    }
+    .block-label {
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #c84b31;
+      margin-bottom: 6px;
+    }
+    .block-title {
+      font-size: 26px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .block-desc {
+      font-size: 15px;
+      color: #7a7060;
+      line-height: 1.7;
+    }
+
+    .footer {
+      background-color: #1a1a1a;
+      padding: 18px 40px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .footer a {
+      color: #f5f0e8;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 0 12px;
+    }
+    .footer a:hover {
+      color: #c84b31;
+    }
+    .footer a.current {
+      color: #c84b31;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Fav <span>Cars</span></h1>
+    <p>Cars I want to drive before I die, and maybe tune 'em.</p>
+  </div>
+
+  <div class="blocks">
+
+    <div class="block">
+      <div class="block-img">
+        <img src="assets/r32.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">01</div>
+      <div class="block-label">AWD, Godzilla, JDM</div>
+      <div class="block-title">Nissan GT-R R32</div>
+      <div class="block-desc">
+        The Nissan GT-R R32, often called “Godzilla,” is a legendary Japanese sports car known for its advanced technology and dominance in motorsports during the late 1980s and early 1990s. It features the RB26DETT twin-turbo inline-6 engine and ATTESA all-wheel-drive system, making it a highly capable and iconic performance vehicle.
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/quattro.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">02</div>
+      <div class="block-label">AWD, Rally legend</div>
+      <div class="block-title">Audi Quattro</div>
+      <div class="block-desc">
+        The Audi Quattro revolutionized rally racing with its introduction of permanent all-wheel drive. Debuting in the early 1980s, it dominated the World Rally Championship and proved the effectiveness of AWD in performance cars. Its turbocharged engine and boxy design made it an icon of both engineering and rally history.
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/964.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">03</div>
+      <div class="block-label">RWD, Slick and Classic sports car</div>
+      <div class="block-title">Porsche 911 (964)</div>
+      <div class="block-desc">
+        The Porsche 911 (964) represents a major evolution of the classic 911, blending traditional design with modern improvements such as power steering, ABS, and optional all-wheel drive. Produced in the late 1980s and early 1990s, it retains the timeless 911 silhouette while offering improved comfort and performance.
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="block-img">
+      <img src="assets/e30.jpg" style="width:300px; height:200px;">
+    </div>
+    <div class="block-text">
+      <div class="block-num">04</div>
+      <div class="block-label">RWD, Classic German sedan</div>
+      <div class="block-title">BMW E30</div>
+      <div class="block-desc">
+        The BMW E30 is one of the most beloved generations of the 3 Series, produced in the 1980s and early 1990s. Known for its balanced handling, rear-wheel drive layout, and simple yet engaging driving experience, the E30 remains a favorite among enthusiasts and is widely used in both street builds and motorsport.
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+  <div class="footer">
+    <a href="index.html">About Me</a>
+    <a href="artists.html">Fav Artists</a>
+    <a href="booksfilms.html">Books &amp; Films</a>
+    <a href="cars.html" class="current">Fav Cars</a>
+    <a href="games.html">Fav Games</a>
+  </div>
+
+</body>
+</html>

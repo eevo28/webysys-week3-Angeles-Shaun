@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>My Crib — Fav Artists</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f0e8;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* TOP HEADER */
+    .header {
+      background-color: #1a1a1a;
+      color: white;
+      padding: 40px;
+    }
+    .header h1 {
+      font-size: 60px;
+      margin: 0;
+    }
+    .header h1 span {
+      color: #c84b31;
+    }
+    .header p {
+      margin-top: 8px;
+      font-size: 15px;
+      color: #7a7060;
+      font-style: italic;
+    }
+
+    /* BLOCKS / ENTRIES */
+    .blocks {
+      padding: 40px;
+    }
+
+    .block {
+      background-color: white;
+      border: 2px solid #ddd6c8;
+      border-radius: 4px;
+      margin-bottom: 24px;
+      overflow: hidden;
+
+      transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out, border-color 0.5s ease-in-out;
+    }
+    .block:hover {
+      border-color: #c84b31;
+      transform: scale(1.05);
+      transition: 0.5s;
+      transition-delay: 0.25s;
+      box-shadow: 0 10px 25px #c84b31;
+
+    }
+
+    /* Image placeholder */
+    .block-img {
+      background-color: #ddd6c8;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #7a7060;
+    }
+    .block-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Text area */
+    .block-text {
+      padding: 24px 28px;
+    }
+    .block-num {
+      font-size: 50px;
+      font-weight: bold;
+      color: #ddd6c8;
+      line-height: 1;
+      margin-bottom: -8px;
+    }
+    .block-label {
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #c84b31;
+      margin-bottom: 6px;
+    }
+    .block-title {
+      font-size: 26px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .block-desc {
+      font-size: 15px;
+      color: #7a7060;
+      line-height: 1.7;
+    }
+
+    /* FOOTER NAV */
+    .footer {
+      background-color: #1a1a1a;
+      padding: 18px 40px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .footer a {
+      color: #f5f0e8;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 0 12px;
+    }
+    .footer a:hover {
+      color: #c84b31;
+    }
+    .footer a.current {
+      color: #c84b31;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP HEADER -->
+  <div class="header">
+    <h1>Fav <span>Artists</span></h1>
+    <p>Music, Arts, and Creators that I idolize.</p>
+  </div>
+
+  <!-- LIST OF ARTISTS -->
+  <div class="blocks">
+
+      
+
+    <div class="block">
+      <div class="block-img">
+        
+        <img src="assets/inoue.jpg" style="width:300px; height:200px;">
+      </div>
+      <div class="block-text">
+        <div class="block-num">01</div>
+        <div class="block-label">Manga artist, writer, illustrator</div>
+        <div class="block-title">Takehiko Inoue</div>
+        <div class="block-desc">Takehiko Inoue is a highly influential Japanese manga creator known for blending deep storytelling with expressive, realistic artwork. He often explores themes like personal growth, discipline, and human struggle. His most famous works include Slam Dunk (basketball-focused) and Vagabond (a fictionalized account of samurai Miyamoto Musashi). His art style evolved from energetic and stylized to highly detailed and painterly.</div>
+      </div>
+    </div>
+
+
+    <div class="block">
+      <div class="block-img">
+        
+        <img src="assets/rockwell.jpg" style="width:300px; height:200px;">
+      </div>
+      <div class="block-text">
+        <div class="block-num">02</div>
+        <div class="block-label">Painter, illustrator</div>
+        <div class="block-title">Norman Rockwell</div>
+        <div class="block-desc">Norman Rockwell was an American artist best known for his detailed, narrative illustrations depicting everyday life in the United States. His work often appeared on the covers of The Saturday Evening Post, capturing idealized scenes of family, community, and American culture. Despite their warm tone, some of his later works addressed serious social issues like civil rights.</div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-img">
+        <img src="assets/thestrokes.jpg" style="width:300px; height:200px;">
+      </div>
+      <div class="block-text">
+        <div class="block-num">03</div>
+        <div class="block-label">Indie-rock band</div>
+        <div class="block-title">The Strokes</div>
+        <div class="block-desc">The Strokes are an American indie rock band credited with revitalizing garage rock in the early 2000s. Known for their raw sound, catchy riffs, and cool, minimalist style, they rose to fame with their debut album Is This It. The band, fronted by Julian Casablancas, helped shape the sound of modern indie rock and influenced many bands that followed.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER NAV -->
+  <div class="footer">
+    <a href="index.html">About Me</a>
+    <a href="artists.html" class="current">Fav Artists</a>
+    <a href="booksfilms.html">Books &amp; Films</a>
+    <a href="cars.html">Fav Cars</a>
+    <a href="games.html">Fav Games</a>
+  </div>
+
+</body>
+</html>
